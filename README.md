@@ -51,3 +51,4 @@ Then open http://localhost:8080
 2. Sign up / log in
 3. API Keys → Create Key
 4. Copy it and set it as `ANTHROPIC_API_KEY`
+# Auto-Note-Generator
